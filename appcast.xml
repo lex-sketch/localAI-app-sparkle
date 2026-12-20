@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>MacProAI</title>
+        <item>
+            <title>1.0</title>
+            <pubDate>Sat, 19 Dec 2026 22:08:50 -0800</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.6</sparkle:minimumSystemVersion>
+            <enclosure url="lex-sketch.github.io/localAI-app-sparkle/LocalMacProApp.dmg" length="1140736" type="application/octet-stream"/>
+        </item>
+    </channel>
+</rss>
