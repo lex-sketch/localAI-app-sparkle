@@ -8,7 +8,7 @@
             <sparkle:version>3</sparkle:version>
             <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.6</sparkle:minimumSystemVersion>
-            <enclosure url="https://raw.githubusercontent.com/lex-sketch/localAI-app-sparkle/refs/heads/main/LocalMacProAppv1.0.2.dmg" length="1296384" type="application/octet-stream" sparkle:edSignature="f82G/Oi6pnlpw8OitHDqlPyMlH+3C95gFiGcj6yYra70GchchILLPstQc1GT7YOw5gkM72ddRvcF1eOknYdfCw=="/>
+            <enclosure url="https://github.com/lex-sketch/localAI-app-sparkle/releases/download/v1.0.2/LocalMacProAppv1.0.2.dmg" length="1296384" type="application/octet-stream" sparkle:edSignature="f82G/Oi6pnlpw8OitHDqlPyMlH+3C95gFiGcj6yYra70GchchILLPstQc1GT7YOw5gkM72ddRvcF1eOknYdfCw=="/>
         </item>
         <item>
             <title>1.0.1</title>
