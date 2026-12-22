@@ -3,28 +3,13 @@
     <channel>
         <title>MacProAI</title>
         <item>
-            <title>1.0.2</title>
-            <pubDate>Tue, 22 Dec 2026 12:01:55 -0800</pubDate>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <title>1.0.3</title>
+            <pubDate>Tue, 22 Dec 2026 12:25:43 -0800</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.6</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/lex-sketch/localAI-app-sparkle/releases/download/v1.0.2/LocalMacProAppv1.0.2.dmg" length="1296384" type="application/octet-stream" sparkle:edSignature="f82G/Oi6pnlpw8OitHDqlPyMlH+3C95gFiGcj6yYra70GchchILLPstQc1GT7YOw5gkM72ddRvcF1eOknYdfCw=="/>
-        </item>
-        <item>
-            <title>1.0.1</title>
-            <pubDate>Mon, 21 Dec 2026 13:48:09 -0800</pubDate>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.6</sparkle:minimumSystemVersion>
-            <enclosure url="https://raw.githubusercontent.com/lex-sketch/localAI-app-sparkle/refs/heads/main/LocalMacProAppv1.0.1.dmg" length="1197056" type="application/octet-stream"/>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Sat, 19 Dec 2026 22:08:50 -0800</pubDate>
-            <sparkle:version>1</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.6</sparkle:minimumSystemVersion>
-            <enclosure url="https://raw.githubusercontent.com/lex-sketch/localAI-app-sparkle/refs/heads/main/LocalMacProAppv1.0.0.dmg" length="1140736" type="application/octet-stream"/>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/lex-sketch/localAI-app-sparkle/releases/download/v1.0.3/LocalMacProAppv1.0.3.dmg" length="1614419" type="application/octet-stream" sparkle:edSignature="/az/6MWyJ5M0Y4zJpO0AkupN7lWXsSFMkMo8eWQOB2Ks6zgh65GwFVynHvl0yL5eLpX/4+Ow86NrUTpAjI9FCA=="/>
         </item>
     </channel>
 </rss>
